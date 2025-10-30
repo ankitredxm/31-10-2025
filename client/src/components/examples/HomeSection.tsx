@@ -4,7 +4,9 @@ import { ThemeProvider } from "../ThemeProvider";
 export default function HomeSectionExample() {
   return (
     <ThemeProvider>
-      <HomeSection />
+      <div className="h-screen">
+        <HomeSection />
+      </div>
     </ThemeProvider>
   );
 }
