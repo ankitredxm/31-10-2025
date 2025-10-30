@@ -1,3 +1,4 @@
+import { useEffect, useState } from "react";
 import { Check } from "lucide-react";
 import laiciteImage from "@assets/generated_images/Laïcité_secularism_educational_infographic_82f3cd1d.png";
 
@@ -10,10 +11,25 @@ const principles = [
 ];
 
 export function LaiciteSection() {
+  const [scrollY, setScrollY] = useState(0);
+
+  useEffect(() => {
+    const handleScroll = () => {
+      setScrollY(window.scrollY);
+    };
+
+    window.addEventListener("scroll", handleScroll, { passive: true });
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
+
+  const sectionRef = document.getElementById("laicite");
+  const sectionTop = sectionRef?.offsetTop || 0;
+  const relativeScroll = Math.max(0, scrollY - sectionTop + 500);
+
   return (
     <section
       id="laicite"
-      className="py-16 md:py-24 px-4 sm:px-6 lg:px-8 bg-card"
+      className="py-16 md:py-24 px-4 sm:px-6 lg:px-8 bg-card overflow-hidden"
     >
       <div className="max-w-7xl mx-auto">
         <h2 className="text-3xl md:text-4xl font-semibold text-card-foreground mb-8 text-center">
@@ -48,7 +64,12 @@ export function LaiciteSection() {
             </div>
           </div>
 
-          <div className="order-first md:order-last">
+          <div 
+            className="order-first md:order-last transition-transform duration-300"
+            style={{
+              transform: `translateY(${relativeScroll * 0.1}px)`,
+            }}
+          >
             <img
               src={laiciteImage}
               alt="Infographic illustrating the concept of laïcité and religious equality in France"
