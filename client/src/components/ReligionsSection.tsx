@@ -69,7 +69,7 @@ export function ReligionsSection() {
           {religions.map((religion, index) => (
             <Card
               key={index}
-              className="hover-elevate transition-all duration-300 hover:-translate-y-1 animate-in fade-in duration-500"
+              className="hover-elevate transition-all duration-300 hover:-translate-y-2 hover:shadow-xl animate-in fade-in duration-500"
               style={{ animationDelay: `${index * 100}ms` }}
               data-testid={`card-religion-${index}`}
             >

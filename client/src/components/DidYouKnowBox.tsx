@@ -21,7 +21,7 @@ export function DidYouKnowBox() {
   }, []);
 
   return (
-    <Card className="border-l-4 border-l-primary bg-accent/50 hover-elevate" data-testid="card-did-you-know">
+    <Card className="border-l-4 border-l-primary bg-accent/50 hover-elevate animate-pulse-subtle" data-testid="card-did-you-know">
       <CardContent className="p-6">
         <div className="flex items-start gap-4">
           <div className="flex-shrink-0 w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center">

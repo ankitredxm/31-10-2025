@@ -43,7 +43,7 @@ export function LearningOutcomesSection() {
               data-testid={`outcome-${index}`}
             >
               <div className="flex-shrink-0">
-                <div className="w-12 h-12 rounded-full bg-primary text-primary-foreground flex items-center justify-center text-xl font-bold">
+                <div className="w-12 h-12 rounded-full bg-primary text-primary-foreground flex items-center justify-center text-xl font-bold transition-transform hover:scale-110 hover:rotate-12">
                   {outcome.number}
                 </div>
               </div>
