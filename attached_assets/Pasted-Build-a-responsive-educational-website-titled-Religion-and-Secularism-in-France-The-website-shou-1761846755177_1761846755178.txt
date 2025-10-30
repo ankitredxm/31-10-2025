@@ -1,0 +1,61 @@
+Build a responsive educational website titled “Religion and Secularism in France.”
+
+The website should:
+
+🎯 Purpose
+
+Present an overview of France’s secular nature and religious diversity.
+
+Help students understand the concept of laïcité and its cultural impact.
+
+Include the following Expected Learning Outcomes:
+
+Understand the role of religion in France’s history and society.
+
+Explain laïcité (secularism) and its impact on French culture and politics.
+
+Identify major religions practiced in France.
+
+Analyze how France promotes religious freedom and equality.
+
+Develop awareness of how secularism shapes modern French identity and harmony.
+
+🧭 Page Structure
+
+Header: Title “Religion and Secularism in France” + a toggle for Light/Dark mode.
+
+Navigation Bar: Sections → Home, Laïcité, Major Religions, Freedom & Equality, Learning Outcomes.
+
+Home Section: Short introduction using this paragraph:
+
+France is a secular country where freedom of religion is guaranteed by law. The majority of French people identify as Roman Catholic, though active religious practice has declined over time. Islam is the second-largest religion, followed by Protestantism, Judaism, and Buddhism. The French principle of laïcité (secularism) separates religion from government affairs, ensuring equality among all faiths and protecting individual rights to believe—or not believe—freely.
+
+Laïcité Section: Explain the concept of secularism with short bullet points and maybe an image or infographic.
+
+Major Religions Section: Use cards or icons (e.g., ✝️ ☪️ ✡️ ☸️) with short facts.
+
+Freedom & Equality Section: Describe how France promotes religious freedom; can include a small interactive quiz or question box (e.g., “Which law guarantees freedom of religion?”).
+
+Learning Outcomes Section: Display the 5 expected outcomes in a styled list or timeline.
+
+🌙 Functionality
+
+Add a Dark Mode / Light Mode toggle (remember user preference with localStorage).
+
+Include simple animations (e.g., fade-in effects using CSS or Framer Motion).
+
+Ensure responsive design (looks good on mobile and desktop).
+
+Use HTML, CSS (Tailwind or plain), and JavaScript/React.
+
+💡 Bonus Ideas (optional)
+
+Include a small “Did You Know?” fact box that changes on refresh.
+
+Add a footer with references or credits: “Created by Students for Educational Purposes.”
+
+⚙️ Output
+
+A working multi-section website with navigation, dark/light mode, and educational content.
+
+Clean, visually appealing UI suitable for student presentations.
